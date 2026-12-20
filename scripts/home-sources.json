@@ -1,0 +1,43 @@
+{
+  "assets": {
+    "https://fonts.gstatic.com/s/mohave/v13/7cH2v4ksjJunKqM_CdE36I75AIQkY7G8EbSqobrW.woff2": "mohave-bold-italic.woff2",
+    "https://framerusercontent.com/images/rR6HYXBrMmX4cRpXfXUOvpvpB0.png": "grain.png",
+    "https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggexSg.woff2": "manrope.woff2",
+    "https://framerusercontent.com/images/KY5ggOryDPXabSmCzRWKgJDICY.png?scale-down-to=1024&width=849&height=1167": "portrait.avif",
+    "https://fonts.gstatic.com/s/dmmono/v16/aFTR7PB1QTsUX8KYvrGyEYOtbQ.woff2": "dm-mono-light.woff2",
+    "https://framerusercontent.com/assets/yDtI2UI8XcEg1W2je9XPN3Noo.woff2": "inter-semibold.woff2",
+    "https://fonts.gstatic.com/s/dmmono/v16/aFTU7PB1QTsUX8KYthqQBA.woff2": "dm-mono.woff2",
+    "https://fonts.gstatic.com/s/dmmono/v16/aFTR7PB1QTsUX8KYvumzEYOtbQ.woff2": "dm-mono-medium.woff2",
+    "https://framerusercontent.com/images/bAxVf7WyflZFfsgGpOh5tUS5qUE.png?scale-down-to=512&width=1024&height=983": "profile.avif",
+    "https://framerusercontent.com/assets/7lw0VWkeXrGYJT05oB3DsFy8BaY.woff2": "inter-variable.woff2",
+    "https://framerusercontent.com/assets/aqiiD4LUKkKzXdjGL5UzHq8bo5w.woff2": "inter-light.woff2",
+    "https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2": "inter-regular.woff2",
+    "https://framerusercontent.com/assets/iwWTDc49ENF2tCHbqlNARXw6Ug.woff2": "inter-display-medium.woff2",
+    "https://framerusercontent.com/images/KY5ggOryDPXabSmCzRWKgJDICY.png?width=849&height=1167": "portrait-full.webp",
+    "https://framerusercontent.com/images/bAxVf7WyflZFfsgGpOh5tUS5qUE.png?width=1024&height=983": "favicon.avif"
+  },
+  "modules": {
+    "rolldown-runtime.hBrq4iGT.mjs": "d70c8ad82cd63bc7af0126aa9df6d06f06328ee9cd2c1a87f2b31b9653a7b96e",
+    "react.BEI-V41z.mjs": "9208aa84be1c09e09bf0dbc55df02295d5c2a2bc9567f31a56cff48401482d1d",
+    "motion.CqRbEk_Y.mjs": "72f5c9ce9cb1f5a54b008b6b9eed18c6d0fe49b3baaaaab560a6f3ae88a215c2",
+    "framer.dIjUY9QZ.mjs": "7da02e7e87d91fa5034a820223481f27dd13e21c425dd2b84b46773b70b48fe3",
+    "index.es.Bl5Mr7oN.mjs": "9891d4458e5cdd4529be11cbcdedfb6d805d9a81c80ffbcd553069702b8625c0",
+    "utils.DM2fRvv-.mjs": "a5205f492ab41ab0ec3cf01cd10a14759a54d81748ebb504628edc75863e33d5",
+    "fVxnimdqP.BGFUQ_KS.mjs": "b433c8b0cc1ca36440872d6926307f1e643cab71e531c81affbfb768a2984451",
+    "YckFIlg3V.BiTQIry8.mjs": "ca9e43e743fcbfda3b43278ab979f12bb28e974a76db26005b75982967e8385b",
+    "Grain.CxvI6UrR.mjs": "4361e34f85cf6a03f2b0a22660a951c71c993c873e20b51c0d652f83a0a40c50",
+    "ScrollbarHider.llk0hBNb.mjs": "ade7d847acd3c89b5353ec25ece52465cc5d9479e54c8b63875e7a06d76d6209",
+    "Texttype.DufZbOfA.mjs": "7194e4f8142a7d03d8b66fa43f20f55528f9a17703ee006082fbf1f2c3a0987f",
+    "Smooth_Scroll.3gc8w2jP.mjs": "988427863f5c000f216f4ecd98a6e930c085b7ed704a20e95a301ed7e87ccf33",
+    "s0y5Rymtd.DoMgR3bB.mjs": "c57f30ee9f2ad6c3a36f32eac409ae75ef502df6e5577adb231c0b4566128341",
+    "ArrowForward.js": "1574635aea1951c07c018c731973d47590311aebcc8f7e4d3ea16b4553072360",
+    "Material.XC3d1F74.mjs": "68522c0db468e74838bc106cd0680ce64dd9d3efbf809cbf85f96442ba0812f6",
+    "Z7putK0ON.BvCipWCZ.mjs": "295e59092c5619d70aad29e706b06d48550675e648bd31b12cc24fba8944fbb7",
+    "TextReveal.O3tpOvsS.mjs": "20087e3a03f0cc366c3ba89ead392929cf59a017a385a512d3abfeeb07769795",
+    "shared-lib.DnmAdU2o.mjs": "ee4627cc2ef62068016b5000a0bd7bfca59a986a96cb77f2bb85b0a2cfab95a5",
+    "augiA20Il.C3bQ3727.mjs": "0a51db10e6b4f68df4477f7e9d3e4dd7952750927d5100b334b034674b8a12ea",
+    "flOnkV2eSZIZQRhN3Ek5wMdPPXf0bZip9Rp_WpuhqyI.BuKSk6vs.mjs": "2edae24e14b0f4875a714db2204e58f656dfb490ced5ebf68098d1f5dfd5dfc5",
+    "PX9hIOIVM.Da3eTBu0.mjs": "2a2543e05979f96a081f2741dfd8750df532262b0cf6d82a91815acaed156503",
+    "script_main.CXaUYHV0.mjs": "c166414b46385dddabbc2d343553afb90cee4cf4502832c09aefa60d85508afa"
+  }
+}
