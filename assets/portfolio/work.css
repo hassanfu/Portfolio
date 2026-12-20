@@ -584,8 +584,10 @@ html:lang(zh) .framer-1ua6iqa .framer-fit-text h1 {
   transform-origin: left center;
   transform: scale(.84);
 }
-html:lang(zh) .translated-intro { letter-spacing: normal !important; line-height: 1.6 !important; }
-html:lang(zh) .translated-intro > span { display: inline !important; margin-right: 0 !important; }
+.home-bio { display: grid; gap: clamp(16px, 1.6vw, 32px); }
+.home-bio p > span { display: inline-block; margin-right: .25em; color: var(--bio-base); transition: color .2s ease-out; }
+html:lang(zh) .translated-intro, .home-bio:lang(zh) p { letter-spacing: normal !important; line-height: 1.6 !important; }
+html:lang(zh) .translated-intro > span, .home-bio:lang(zh) p > span { display: inline !important; margin-right: 0 !important; }
 @media (max-width: 809px) {
   .site-bar .site-toggle { order: 1; }
   .site-bar > .site-language, [data-framer-name="navbar"] .site-language {

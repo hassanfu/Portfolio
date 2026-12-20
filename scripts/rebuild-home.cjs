@@ -45,7 +45,9 @@ function patch(file, code, server) {
     code = next;
   }
   if (file.startsWith('flOnkV2e')) {
-    code = 'import{P as onHomeMount}from"./react.BEI-V41z.mjs";' + code;
+    replace('children:m(Le,{baseColor:', 'children:m(HomeBio,{baseColor:');
+    replace(/tag:`h1`,text:\$\(`v9`,s\)\?\?`Design System Designer with [^`]+`,/, '');
+    code = 'import{HomeBio}from"./home-bio.mjs";import{P as onHomeMount}from"./react.BEI-V41z.mjs";' + code;
     // Signal when the home component is committed so that the language
     // adapter can translate Framer's text without replacing the SSR tree.
     replace('ti=M(_(function(e,t){let n=p(null)', 'ti=M(_(function(e,t){onHomeMount(()=>{document.dispatchEvent(new Event("home-mounted"))},[]);let n=p(null)');
@@ -61,6 +63,12 @@ function patch(file, code, server) {
     replace(/Xr=\(\)=>\(\{from:.*?Qr=\{/, 'Qr={');
     replace(/(className:`framer-1dvq5oy`),children:m\(pe,.*?\}\)\]\}\)\]\}\),m\(`div`,\{id:`overlay`/, '"data-work-list":"",suppressHydrationWarning:true,dangerouslySetInnerHTML:{__html:""}})]})]}),m(`div`,{id:`overlay`');
     replace(/ti\.loader=\{load:.*?\}\},ri=\{exports:/,'ti.loader={load:(e,t)=>Promise.allSettled([k(nr,{},t),k(dt,{},t),k(Fe,{},t)])},ri={exports:');
+  }
+  if (file.startsWith('TextReveal.')) {
+    // Preserve the original scroll effect while allowing language-specific word boundaries.
+    replace('x=(i||``).split(` `)', 'x=e.words||(i||``).split(` `)');
+    replace('let D=p;', 'let D=p,renderWord=e.renderWord;');
+    replace('return s(`span`,{style:{display:`inline-block`', 'return renderWord?renderWord(e,t,o):s(`span`,{style:{display:`inline-block`');
   }
   if (file.startsWith('script_main.')) {
     if (server) code += '\nexport {S as homeReact} from "./react.BEI-V41z.mjs";';
@@ -90,6 +98,7 @@ async function bundle(server) {
       name: 'home-export',
       setup(build) {
         build.onResolve({ filter: /.*/ }, args => {
+          if (args.path === './home-bio.mjs') return { path: path.join(__dirname, 'home-bio.mjs') };
           const file = path.basename(args.path);
           if (Object.hasOwn(files.modules, file)) return { path: file, namespace: 'home' };
           // Keep dynamic imports for unrelated Framer routes out of this build.

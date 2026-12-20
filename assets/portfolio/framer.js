@@ -47,7 +47,6 @@
   ];
 
   const intros = {
-    home: '我是一名设计系统设计师，擅长用系统思维梳理设计规范，推动跨团队协作。我常用 Figma 和 Framer 搭建易于扩展的组件库，编写设计规范，梳理团队的协作流程。我也熟悉 Apple 人机界面指南和 Google Material Design。最近，我在用 Cursor、Codex 和 Claude 自动处理重复工作，让不同界面的设计更一致，减少从设计到交付的重复劳动。我希望设计系统既能帮团队做好设计，也能让大家每天的工作更轻松。',
     about: '我专注于设计系统的建设，习惯从整体看问题，也喜欢和不同团队一起推进设计。我熟悉 Apple 和 Google 等平台的设计指南，常用 Figma 和 Framer 搭建组件库、编写规范文档。我也在用 Cursor、Codex 和 Claude 改进日常工作流程，结合调研、设计评审和项目实践，持续提升设计质量和交付效率。'
   };
   const originalWords = new WeakMap();
