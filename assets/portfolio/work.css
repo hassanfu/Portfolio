@@ -285,6 +285,31 @@
   cursor: zoom-in;
 }
 .work-image img { display: block; width: 100%; height: auto; }
+/* Match the screen to the photographed bezel at every width. The lightbox
+   still links to the full, flat campaign artwork. */
+@supports (width: 1cqw) {
+  .ggc-laptop {
+    container-type: inline-size;
+    aspect-ratio: 1617 / 973;
+    overflow: hidden;
+    background: url(gmgn/laptop.webp) center / cover no-repeat;
+  }
+  .ggc-laptop img {
+    position: absolute;
+    left: 21.4595%;
+    top: 19.2189%;
+    width: 71.9852%;
+    transform-origin: top left;
+    /* Screen corners clockwise in the 1617 × 973 plate:
+       (347,187), (1376,73), (1337,805), (302,790). */
+    transform: perspective(100cqw) matrix3d(
+       .728455, -.080703, .244460, 0,
+      -.068581,  .918991, .031013, 0,
+             0,        0,       1, 0,
+             0,        0,       0, 1
+    );
+  }
+}
 .work-gallery .work-image {
   background: black;
   box-shadow: 0 0 0 1px #202020;
@@ -454,7 +479,7 @@ dialog.work-viewer {
   .case-head h1::before { right: -3px; }
   .case-head p, .case-page h2, .work-feature h2 { font-size: 21px; line-height: 1.5; }
   .case-summary, .case-body, .work-education .work-feature { display: block; }
-  .case-meta { grid-template-columns: 1fr 1fr; gap: 24px 18px; margin-top: 26px; font-size: 16px; }
+  .case-page .case-meta { grid-template-columns: 1fr 1fr; gap: 24px 18px; margin-top: 26px; font-size: 16px; }
   .case-meta div:nth-child(3) { grid-column: span 2; }
   .case-page dd { margin-top: 4px; }
   .case-chapter + .case-chapter { margin-top: 80px; }

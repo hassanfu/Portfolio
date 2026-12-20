@@ -22,7 +22,6 @@
     'My Projects': '我的作品', Concept: '设计理念', Time: '时间',
     'About me': '关于我', 'Design Systems & AI Workflow Designer': '设计系统与 AI 工作流设计师',
     '.ability': '.专业方向', '.experience': '.工作经验', '.location': '.所在地',
-    'Product designer': '产品设计师',
     '4 years': '4 年', Shenzhen: '深圳', 'Shenzhen, China': '中国深圳',
     'UIUX Design': '界面与体验设计', 'Design System': '设计系统',
     '4 Years Experience': '4 年经验', 'Post-2000s': '00 后', 'AI Alchemist': 'AI 炼金术士',

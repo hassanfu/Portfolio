@@ -16,7 +16,7 @@
     'Product design': '产品设计', 'Design system': '设计系统', 'Teacher workspace': '教师工作台',
     'UI Design': '界面设计', 'Vibe Coding': 'AI 辅助编程', 'Sina News': '新浪新闻',
     '2026 — Now': '2026 至今', '2026 — Present': '2026 至今',
-    'UI/UX Designer': 'UI/UX 设计师', 'Design System Designer': '设计系统设计师',
+    'Product designer': '产品设计师', 'UI/UX Designer': 'UI/UX 设计师', 'Design System Designer': '设计系统设计师',
     'UI Designer · Intern': 'UI 设计实习生', 'Figma, AI workflows': 'Figma、AI 工作流',
     'Figma, Framer, Codex': 'Figma、Framer、Codex', Web: '网页端',
     timeframe: '项目时间', role: '我的角色', tools: '使用工具', platform: '平台',
