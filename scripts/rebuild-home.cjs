@@ -11,6 +11,7 @@ const { PassThrough } = require('node:stream');
 const esbuild = require('esbuild');
 
 const project = path.resolve(__dirname, '..');
+const career = fs.readFileSync(path.join(__dirname, 'home-career.html'), 'utf8').trim();
 const files = require('./home-sources.json');
 const site = 'https://framerusercontent.com/sites/SS3tgRVYiOaJcxEJsztvB/';
 const arrow = 'https://framerusercontent.com/modules/bbCOPtP1LONZuLPi23Fj/Eah5VrIhLJ3JWtam56gU/ArrowForward.js';
@@ -48,6 +49,9 @@ function patch(file, code, server) {
     // Signal when the home component is committed so that the language
     // adapter can translate Framer's text without replacing the SSR tree.
     replace('ti=M(_(function(e,t){let n=p(null)', 'ti=M(_(function(e,t){onHomeMount(()=>{document.dispatchEvent(new Event("home-mounted"))},[]);let n=p(null)');
+    // Include the same career section in the initial HTML and the responsive Framer tree.
+    const afterHero = 'm(y.div,{className:`framer-wd4uvt`';
+    replace(afterHero, 'm("section",{className:"home-career","aria-labelledby":"career-title",suppressHydrationWarning:true,dangerouslySetInnerHTML:{__html:' + JSON.stringify(career) + '}}),' + afterHero);
     // The local project list replaces the old hidden CMS list and its requests.
     replace(/import\{a as Re,i as ze,r as Be\}from"\.\/r4v_cg9CW[^"]+";/,'');
     replace(/import\{n as Me,t as Ne\}from"\.\/JsMvgH7oG[^"]+";/,'');
@@ -134,7 +138,7 @@ async function main() {
   if (start < 0 || end <= start) throw new Error('Unexpected home page structure');
   const client = await bundle(false);
   const markup = await prerender();
-  if (!markup.includes('data-work-list') || !markup.includes('site-language')) {
+  if (!markup.includes('data-work-list') || !markup.includes('site-language') || !markup.includes('home-career')) {
     throw new Error('Missing portfolio slots');
   }
   fs.writeFileSync(path.join(project, 'assets/home/home.mjs'), client);

@@ -1,0 +1,139 @@
+@font-face {
+  font-family: "Press Start 2P";
+  src: url(career/gmgn.woff2) format("woff2");
+  font-display: swap;
+  unicode-range: U+47, U+4D-4E;
+}
+
+.home-career {
+  --inset: clamp(26px, 3.5vw, 60px);
+  --mark: clamp(14px, 1.35vw, 20px);
+  box-sizing: border-box;
+  flex: none;
+  width: 100%;
+  max-width: 1920px;
+  padding: 0 60px;
+  color: #d7d7d7;
+  font: 400 clamp(14px, 1.15vw, 16px)/1.5 var(--work-sans);
+  -webkit-font-smoothing: antialiased;
+}
+.home-career :is(ol, ul, h3) { margin: 0; padding: 0; list-style: none; }
+.career-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  position: relative;
+}
+.career-timeline::before, .career-timeline > li::before, .career-timeline > li::after {
+  content: "";
+  position: absolute;
+  background: center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+.career-timeline::before {
+  inset: -2.667px 0 auto;
+  height: 5.333px;
+  background-image: url(career/rule.svg);
+}
+.career-timeline > li { position: relative; }
+.career-timeline > li::before {
+  left: 0;
+  top: -2.667px;
+  height: 5.333px;
+  width: clamp(292px, 26vw, 410px);
+  transform-origin: left center;
+  transform: rotate(90deg);
+  background-image: url(career/line.svg);
+}
+.career-timeline > li:last-child::before { background-image: url(career/line-end.svg); }
+.career-timeline > li::after {
+  width: 13px;
+  aspect-ratio: 1;
+  left: -6.5px;
+  top: -6.5px;
+  background-image: url(career/dot.svg);
+}
+.career-timeline a {
+  display: block;
+  padding: clamp(26px, 2.7vw, 50px) calc(var(--inset) * .55) 16px var(--inset);
+  color: inherit;
+  text-decoration: none;
+}
+.career-timeline a:focus-visible { outline: 1px solid currentColor; outline-offset: 4px; }
+.career-company {
+  display: flex;
+  align-items: center;
+  height: 2em;
+  gap: .65em;
+  white-space: nowrap;
+  font-size: var(--mark);
+}
+.career-company > :last-child { transform: translateY(.22em); }
+.career-timeline h3 {
+  font: 500 clamp(19px, 1.72vw, 26px)/1.35 var(--work-sans);
+  letter-spacing: -.02em;
+  margin: clamp(18px, 1.6vw, 28px) 0 clamp(16px, 1.45vw, 24px);
+}
+.career-timeline ul {
+  display: grid;
+  gap: .78em;
+  color: #929292;
+  transition: color .2s;
+}
+.career-timeline a:is(:hover, :focus-visible) ul { color: #ccc; }
+.career-timeline a:is(:hover, :focus-visible) h3 { color: white; }
+
+/* Brand lockups scale as a unit, using the layer positions from the design. */
+.career-gmgn {
+  font: 400 1.355em/1 "Press Start 2P", monospace;
+  box-sizing: border-box;
+  height: 1.47em;
+  padding: .47em 0 0 1.87em;
+  color: #e0e0e0;
+  background: url(career/gmgn-icon.svg) left center / 1.47em auto no-repeat;
+}
+.career-mexc {
+  width: 7.66em;
+  height: 1.127em;
+  background:
+    url(career/mexc-symbol.svg) left center / 23.39% auto no-repeat,
+    url(career/mexc-name.svg) right center / 71.17% auto no-repeat;
+}
+.career-sina {
+  width: 6.91em;
+  height: 3.068em;
+  margin-block: -.538em;
+  transform: translateY(-.14em);
+  background: url(career/sina.png) center / contain no-repeat;
+}
+.career-sina::before {
+  content: "";
+  display: block;
+  height: 100%;
+  mask: url(career/sina-mask.png) center / contain no-repeat;
+  background:
+    url(career/sina-eye.svg) 1.279em .746em / .877em .618em no-repeat,
+    url(career/sina-type.svg) -.195em 1.255em / 7.091em 1.823em no-repeat;
+}
+@media (min-width: 1024px) and (max-width: 1439.98px) {
+  /* The fixed-height hero and 160px section gaps leave extra space here. */
+  .home-career {
+    padding-inline: 40px;
+    margin-block: calc(20vw - 358px) -54px;
+  }
+}
+@media (max-width: 1023.98px) {
+  .home-career { padding-inline: 24px; --inset: 20px; }
+}
+@media (max-width: 809.98px) {
+  .home-career { padding-inline: 6px 0; --inset: 25px; --mark: 16px; }
+  .career-timeline { grid-template-columns: 1fr; }
+  .career-timeline > li::before { width: 230px; }
+  .career-timeline > li:last-child::before { width: 180px; }
+  .career-timeline > li + li {
+    background: url(career/rule.svg) center -2.667px / 100% 5.333px no-repeat;
+  }
+  .career-timeline a { padding-block: 28px 36px; }
+  .career-timeline > li:last-child a { padding-bottom: 0; }
+  .career-timeline h3 { margin: 18px 0 12px; }
+  .career-timeline ul { gap: 7px; }
+}
